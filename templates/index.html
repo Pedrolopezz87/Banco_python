@@ -1,0 +1,48 @@
+<link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+<!DOCTYPE html>
+<html>
+<head>
+    <title>Banco Digital</title>
+    <link rel="stylesheet" href="{{ url_for('static', filename='style.css') }}">
+</head>
+
+<body>
+
+<div class="container">
+    <h1>💳 Banco Digital</h1>
+
+    <a href="/cliente">➕ Criar Cliente</a>
+    <a href="/conta">🏦 Criar Conta</a>
+
+    <div class="card">
+        <h3>Depositar</h3>
+        <form action="/depositar" method="post">
+            <input type="text" name="conta" placeholder="Conta">
+            <input type="text" name="valor" placeholder="Valor">
+            <button>Depositar</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <h3>Sacar</h3>
+        <form action="/sacar" method="post">
+            <input type="text" name="conta" placeholder="Conta">
+            <input type="text" name="valor" placeholder="Valor">
+            <button>Sacar</button>
+        </form>
+    </div>
+
+    <div class="card">
+        <h3>Transferir</h3>
+        <form action="/transferir" method="post">
+            <input type="text" name="origem" placeholder="Conta origem">
+            <input type="text" name="destino" placeholder="Conta destino">
+            <input type="text" name="valor" placeholder="Valor">
+            <button>Transferir</button>
+        </form>
+    </div>
+
+</div>
+
+</body>
+</html>
